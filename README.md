@@ -7,9 +7,6 @@
 ▶️ **[Watch Demo Video on Youtube](https://youtu.be/dmW97PE1v04)**
 
 
-Sentinel connects **Off-Chain AI** with **On-Chain Enforcement**, enabling smart contracts to assess wallet risk in real-time using Soroban.
-
-
 ### **Pay Crypto. Receive INR. One QR.**
 
 *A cross-currency, escrow-backed payment infrastructure built on Polygon — where blockchain meets real money.*
